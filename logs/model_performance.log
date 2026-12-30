@@ -1,0 +1,32 @@
+2026-12-29 14:40:34 | INFO     | pricepulse.model | Trained models on 96000 rows (test=24000, split=2026-09-25) | RF RMSE=2.2139 R2=-0.0626 | XGB RMSE=2.2226 R2=-0.0710 | Best=random_forest
+2026-12-29 14:40:34 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 14:40:34 | INFO     | pricepulse.model | Saved trained models and metadata to C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 14:42:24 | INFO     | pricepulse.model | Trained models on 96000 rows (test=24000, split=2026-12-05) | RF RMSE=3.1352 R2=0.2980 | XGB RMSE=3.1213 R2=0.3043 | Best=xgboost
+2026-12-29 14:42:24 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 14:42:24 | INFO     | pricepulse.model | Saved trained models and metadata to C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 14:42:44 | INFO     | pricepulse.model | Trained models on 1125 rows (test=282, split=2026-11-21) | RF RMSE=3.0732 R2=0.3693 | XGB RMSE=3.2108 R2=0.3116 | Best=random_forest
+2026-12-29 14:42:44 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\AppData\Local\Temp\pytest-of-deepthi\pytest-1\test_train_compare_and_persist0\models
+2026-12-29 14:42:44 | INFO     | pricepulse.model | Saved trained models and metadata to C:\Users\deepthi\AppData\Local\Temp\pytest-of-deepthi\pytest-1\test_train_compare_and_persist0\models
+2026-12-29 14:42:45 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 14:44:44 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 14:44:52 | INFO     | pricepulse.model | Trained models on 1125 rows (test=282, split=2026-11-21) | RF RMSE=3.0732 R2=0.3693 | XGB RMSE=3.2108 R2=0.3116 | Best=random_forest
+2026-12-29 14:44:52 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\AppData\Local\Temp\pytest-of-deepthi\pytest-2\test_train_compare_and_persist0\models
+2026-12-29 14:44:52 | INFO     | pricepulse.model | Saved trained models and metadata to C:\Users\deepthi\AppData\Local\Temp\pytest-of-deepthi\pytest-2\test_train_compare_and_persist0\models
+2026-12-29 14:52:08 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 14:52:12 | INFO     | pricepulse.model | Trained models on 1125 rows (test=282, split=2026-11-21) | RF RMSE=3.0732 R2=0.3693 | XGB RMSE=3.2108 R2=0.3116 | Best=random_forest
+2026-12-29 14:52:12 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\AppData\Local\Temp\pytest-of-deepthi\pytest-3\test_train_compare_and_persist0\models
+2026-12-29 14:52:12 | INFO     | pricepulse.model | Saved trained models and metadata to C:\Users\deepthi\AppData\Local\Temp\pytest-of-deepthi\pytest-3\test_train_compare_and_persist0\models
+2026-12-29 14:55:01 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 14:56:27 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 15:04:20 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 15:13:17 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 15:14:41 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 15:25:28 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 15:27:41 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 15:27:46 | INFO     | pricepulse.model | Trained models on 1125 rows (test=282, split=2026-11-21) | RF RMSE=3.0732 R2=0.3693 | XGB RMSE=3.2108 R2=0.3116 | Best=random_forest
+2026-12-29 15:27:47 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\AppData\Local\Temp\pytest-of-deepthi\pytest-5\test_train_compare_and_persist0\models
+2026-12-29 15:27:47 | INFO     | pricepulse.model | Saved trained models and metadata to C:\Users\deepthi\AppData\Local\Temp\pytest-of-deepthi\pytest-5\test_train_compare_and_persist0\models
+2026-12-29 15:28:27 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 15:32:37 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-29 16:07:59 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models
+2026-12-30 20:41:54 | INFO     | pricepulse.model | Loaded ML model bundle from C:\Users\deepthi\Downloads\s2\PricePulse\models

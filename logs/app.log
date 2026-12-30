@@ -1,0 +1,190 @@
+2026-12-29 14:38:13 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:38:33 | INFO     | pricepulse.seed | Seeded 50000 products, 200000 sales, 150000 competitor prices, 250000 events in 19.83s.
+2026-12-29 14:39:16 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:39:16 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:39:16 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.72s.
+2026-12-29 14:39:16 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:39:16 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:39:17 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.73s.
+2026-12-29 14:39:17 | INFO     | pricepulse.products | Created product PRD-TEST-001 (Test Wireless Mouse) by admin
+2026-12-29 14:39:17 | INFO     | pricepulse.products | Updated product PRD-TEST-001 by admin
+2026-12-29 14:39:17 | INFO     | pricepulse.products | Deleted product PRD-TEST-001 by admin
+2026-12-29 14:39:17 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:39:17 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:39:18 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.72s.
+2026-12-29 14:39:18 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:39:18 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:39:19 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.73s.
+2026-12-29 14:41:24 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:41:56 | INFO     | pricepulse.seed | Seeded 50000 products, 200000 sales, 150000 competitor prices, 250000 events in 32.13s.
+2026-12-29 14:42:37 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:37 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:38 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.72s.
+2026-12-29 14:42:38 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:38 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:39 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.73s.
+2026-12-29 14:42:39 | INFO     | pricepulse.products | Created product PRD-TEST-001 (Test Wireless Mouse) by admin
+2026-12-29 14:42:39 | INFO     | pricepulse.products | Updated product PRD-TEST-001 by admin
+2026-12-29 14:42:39 | INFO     | pricepulse.products | Deleted product PRD-TEST-001 by admin
+2026-12-29 14:42:39 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:39 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:39 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.72s.
+2026-12-29 14:42:39 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:39 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:40 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.82s.
+2026-12-29 14:42:40 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:40 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:41 | INFO     | pricepulse.seed | Seeded 60 products, 1500 sales, 180 competitor prices, 400 events in 0.73s.
+2026-12-29 14:42:44 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:44 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:42:45 | INFO     | pricepulse.seed | Seeded 20 products, 300 sales, 60 competitor prices, 200 events in 1.18s.
+2026-12-29 14:44:41 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:41 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:42 | INFO     | pricepulse.seed | Seeded 50 products, 500 sales, 150 competitor prices, 300 events in 1.17s.
+2026-12-29 14:44:42 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:44 | INFO     | pricepulse.events | Started background real-time event worker.
+2026-12-29 14:44:44 | INFO     | pricepulse.api | PricePulse FastAPI service started.
+2026-12-29 14:44:46 | INFO     | pricepulse.api | PricePulse FastAPI service stopped.
+2026-12-29 14:44:46 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:46 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:47 | INFO     | pricepulse.seed | Seeded 50 products, 500 sales, 150 competitor prices, 300 events in 1.18s.
+2026-12-29 14:44:47 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:47 | INFO     | pricepulse.events | Started background real-time event worker.
+2026-12-29 14:44:47 | INFO     | pricepulse.api | PricePulse FastAPI service started.
+2026-12-29 14:44:48 | INFO     | pricepulse.products | Created product PRD-API-999 (API Validated Keyboard) by admin
+2026-12-29 14:44:48 | INFO     | pricepulse.products | Updated product PRD-API-999 by admin
+2026-12-29 14:44:48 | INFO     | pricepulse.products | Deleted product PRD-API-999 by admin
+2026-12-29 14:44:48 | INFO     | pricepulse.api | PricePulse FastAPI service stopped.
+2026-12-29 14:44:48 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:48 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:49 | INFO     | pricepulse.seed | Seeded 50 products, 500 sales, 150 competitor prices, 300 events in 1.18s.
+2026-12-29 14:44:49 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:49 | INFO     | pricepulse.events | Started background real-time event worker.
+2026-12-29 14:44:49 | INFO     | pricepulse.api | PricePulse FastAPI service started.
+2026-12-29 14:44:50 | INFO     | pricepulse.api | PricePulse FastAPI service stopped.
+2026-12-29 14:44:50 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:50 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:51 | INFO     | pricepulse.seed | Seeded 60 products, 1500 sales, 180 competitor prices, 400 events in 1.23s.
+2026-12-29 14:44:52 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:52 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:54 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 1.11s.
+2026-12-29 14:44:54 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:54 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:55 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 1.21s.
+2026-12-29 14:44:55 | INFO     | pricepulse.products | Created product PRD-TEST-001 (Test Wireless Mouse) by admin
+2026-12-29 14:44:55 | INFO     | pricepulse.products | Updated product PRD-TEST-001 by admin
+2026-12-29 14:44:55 | INFO     | pricepulse.products | Deleted product PRD-TEST-001 by admin
+2026-12-29 14:44:55 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:55 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:56 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.97s.
+2026-12-29 14:44:56 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:56 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:57 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.83s.
+2026-12-29 14:44:57 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:57 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:44:58 | INFO     | pricepulse.seed | Seeded 20 products, 300 sales, 60 competitor prices, 200 events in 0.86s.
+2026-12-29 14:52:05 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:05 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:06 | INFO     | pricepulse.seed | Seeded 50 products, 500 sales, 150 competitor prices, 300 events in 0.71s.
+2026-12-29 14:52:06 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:08 | INFO     | pricepulse.events | Started background real-time event worker.
+2026-12-29 14:52:08 | INFO     | pricepulse.api | PricePulse FastAPI service started.
+2026-12-29 14:52:08 | INFO     | pricepulse.api | PricePulse FastAPI service stopped.
+2026-12-29 14:52:09 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:09 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:09 | INFO     | pricepulse.seed | Seeded 50 products, 500 sales, 150 competitor prices, 300 events in 0.72s.
+2026-12-29 14:52:09 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:09 | INFO     | pricepulse.events | Started background real-time event worker.
+2026-12-29 14:52:09 | INFO     | pricepulse.api | PricePulse FastAPI service started.
+2026-12-29 14:52:10 | INFO     | pricepulse.products | Created product PRD-API-999 (API Validated Keyboard) by admin
+2026-12-29 14:52:10 | INFO     | pricepulse.products | Updated product PRD-API-999 by admin
+2026-12-29 14:52:10 | INFO     | pricepulse.products | Deleted product PRD-API-999 by admin
+2026-12-29 14:52:10 | INFO     | pricepulse.api | PricePulse FastAPI service stopped.
+2026-12-29 14:52:10 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:10 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:10 | INFO     | pricepulse.seed | Seeded 50 products, 500 sales, 150 competitor prices, 300 events in 0.76s.
+2026-12-29 14:52:10 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:10 | INFO     | pricepulse.events | Started background real-time event worker.
+2026-12-29 14:52:10 | INFO     | pricepulse.api | PricePulse FastAPI service started.
+2026-12-29 14:52:11 | INFO     | pricepulse.api | PricePulse FastAPI service stopped.
+2026-12-29 14:52:11 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:11 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:12 | INFO     | pricepulse.seed | Seeded 60 products, 1500 sales, 180 competitor prices, 400 events in 0.71s.
+2026-12-29 14:52:13 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:13 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:13 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.71s.
+2026-12-29 14:52:14 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:14 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:14 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.72s.
+2026-12-29 14:52:14 | INFO     | pricepulse.products | Created product PRD-TEST-001 (Test Wireless Mouse) by admin
+2026-12-29 14:52:14 | INFO     | pricepulse.products | Updated product PRD-TEST-001 by admin
+2026-12-29 14:52:14 | INFO     | pricepulse.products | Deleted product PRD-TEST-001 by admin
+2026-12-29 14:52:14 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:14 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:15 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.72s.
+2026-12-29 14:52:15 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:15 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:16 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.71s.
+2026-12-29 14:52:16 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:16 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:52:17 | INFO     | pricepulse.seed | Seeded 20 products, 300 sales, 60 competitor prices, 200 events in 0.73s.
+2026-12-29 14:54:09 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:54:59 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 14:55:01 | INFO     | pricepulse.events | Started background real-time event worker.
+2026-12-29 14:55:01 | INFO     | pricepulse.api | PricePulse FastAPI service started.
+2026-12-29 14:56:26 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:04:19 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:09:45 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:13:15 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:14:40 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:25:26 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:25:42 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:40 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:40 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:40 | INFO     | pricepulse.seed | Seeded 50 products, 500 sales, 150 competitor prices, 300 events in 0.76s.
+2026-12-29 15:27:40 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:41 | INFO     | pricepulse.events | Started background real-time event worker.
+2026-12-29 15:27:41 | INFO     | pricepulse.api | PricePulse FastAPI service started.
+2026-12-29 15:27:42 | INFO     | pricepulse.api | PricePulse FastAPI service stopped.
+2026-12-29 15:27:42 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:42 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:43 | INFO     | pricepulse.seed | Seeded 50 products, 500 sales, 150 competitor prices, 300 events in 0.73s.
+2026-12-29 15:27:43 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:43 | INFO     | pricepulse.events | Started background real-time event worker.
+2026-12-29 15:27:43 | INFO     | pricepulse.api | PricePulse FastAPI service started.
+2026-12-29 15:27:43 | INFO     | pricepulse.products | Created product PRD-API-999 (API Validated Keyboard) by admin
+2026-12-29 15:27:43 | INFO     | pricepulse.products | Updated product PRD-API-999 by admin
+2026-12-29 15:27:43 | INFO     | pricepulse.products | Deleted product PRD-API-999 by admin
+2026-12-29 15:27:43 | INFO     | pricepulse.api | PricePulse FastAPI service stopped.
+2026-12-29 15:27:43 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:43 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:44 | INFO     | pricepulse.seed | Seeded 50 products, 500 sales, 150 competitor prices, 300 events in 0.72s.
+2026-12-29 15:27:44 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:44 | INFO     | pricepulse.events | Started background real-time event worker.
+2026-12-29 15:27:44 | INFO     | pricepulse.api | PricePulse FastAPI service started.
+2026-12-29 15:27:44 | INFO     | pricepulse.api | PricePulse FastAPI service stopped.
+2026-12-29 15:27:45 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:45 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:46 | INFO     | pricepulse.seed | Seeded 60 products, 1500 sales, 180 competitor prices, 400 events in 0.91s.
+2026-12-29 15:27:47 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:47 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:48 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.91s.
+2026-12-29 15:27:48 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:48 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:49 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.88s.
+2026-12-29 15:27:49 | INFO     | pricepulse.products | Created product PRD-TEST-001 (Test Wireless Mouse) by admin
+2026-12-29 15:27:49 | INFO     | pricepulse.products | Updated product PRD-TEST-001 by admin
+2026-12-29 15:27:49 | INFO     | pricepulse.products | Deleted product PRD-TEST-001 by admin
+2026-12-29 15:27:49 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:49 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:50 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.74s.
+2026-12-29 15:27:50 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:50 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:51 | INFO     | pricepulse.seed | Seeded 120 products, 800 sales, 360 competitor prices, 600 events in 0.72s.
+2026-12-29 15:27:51 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:51 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:27:51 | INFO     | pricepulse.seed | Seeded 20 products, 300 sales, 60 competitor prices, 200 events in 0.74s.
+2026-12-29 15:28:24 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 15:32:34 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-29 16:07:57 | INFO     | pricepulse.db | Database schema initialized successfully.
+2026-12-30 20:41:52 | INFO     | pricepulse.db | Database schema initialized successfully.

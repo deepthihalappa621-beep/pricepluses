@@ -1,0 +1,17 @@
+2026-12-29 14:39:17 | INFO     | pricepulse.pricing | product=PRD-TEST-001 old=35.00 new=38.00 actor=admin reason=Unit test price edit
+2026-12-29 14:42:39 | INFO     | pricepulse.pricing | product=PRD-TEST-001 old=35.00 new=38.00 actor=admin reason=Unit test price edit
+2026-12-29 14:42:46 | INFO     | pricepulse.pricing | APPROVED product=PRD-000001 old=552.74 new=552.74 actor=admin rec_id=1
+2026-12-29 14:44:48 | INFO     | pricepulse.pricing | product=PRD-API-999 old=55.00 new=58.00 actor=admin reason=Manual catalog price update
+2026-12-29 14:44:49 | INFO     | pricepulse.pricing | APPROVED product=PRD-000002 old=304.55 new=365.46 actor=admin rec_id=1
+2026-12-29 14:44:55 | INFO     | pricepulse.pricing | product=PRD-TEST-001 old=35.00 new=38.00 actor=admin reason=Unit test price edit
+2026-12-29 14:44:58 | INFO     | pricepulse.pricing | APPROVED product=PRD-000001 old=552.74 new=552.74 actor=admin rec_id=1
+2026-12-29 14:52:10 | INFO     | pricepulse.pricing | product=PRD-API-999 old=55.00 new=58.00 actor=admin reason=Manual catalog price update
+2026-12-29 14:52:11 | INFO     | pricepulse.pricing | APPROVED product=PRD-000002 old=304.55 new=365.46 actor=admin rec_id=1
+2026-12-29 14:52:14 | INFO     | pricepulse.pricing | product=PRD-TEST-001 old=35.00 new=38.00 actor=admin reason=Unit test price edit
+2026-12-29 14:52:17 | INFO     | pricepulse.pricing | APPROVED product=PRD-000001 old=552.74 new=552.74 actor=admin rec_id=1
+2026-12-29 15:27:43 | INFO     | pricepulse.pricing | product=PRD-API-999 old=55.00 new=58.00 actor=admin reason=Manual catalog price update
+2026-12-29 15:27:44 | INFO     | pricepulse.pricing | APPROVED product=PRD-000002 old=304.55 new=365.46 actor=admin rec_id=1
+2026-12-29 15:27:49 | INFO     | pricepulse.pricing | product=PRD-TEST-001 old=35.00 new=38.00 actor=admin reason=Unit test price edit
+2026-12-29 15:27:51 | INFO     | pricepulse.pricing | APPROVED product=PRD-000001 old=552.74 new=552.74 actor=admin rec_id=1
+2026-12-29 15:38:19 | INFO     | pricepulse.pricing | APPROVED product=PRD-000001 old=418.93 new=418.93 actor=admin rec_id=2
+2026-12-29 15:38:30 | INFO     | pricepulse.pricing | APPROVED product=PRD-000001 old=418.93 new=418.93 actor=admin:reset rec_id=1
